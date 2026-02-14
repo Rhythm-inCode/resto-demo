@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply text-gray-100 font-body;
+  background-color: #0B0B0D;
+}
+
+
+h1, h2, h3, h4 {
+  @apply font-heading;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.section-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(198, 167, 94, 0.5),
+    transparent
+  );
+}
+
